@@ -155,6 +155,8 @@ if checkpoint is not None:
     scaler.load_state_dict(checkpoint['scaler'])
 
 for epoch in range(start_epoch, args.epochs):
+    if args.use_ddp:
+        train_sampler.set_epoch(epoch)
     model.train()
 
     for batch, video in enumerate(train_loader):
