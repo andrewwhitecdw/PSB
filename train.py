@@ -53,7 +53,7 @@ parser.add_argument('--lr_warmup_steps', type=int, default=30000)
 parser.add_argument('--lr_half_life', type=int, default=1000000)
 parser.add_argument('--clip', type=float, default=0.05)
 
-parser.add_argument('--use_ddp', default=True, action='store_true')
+parser.add_argument('--use_ddp', default=False, action='store_true')
 
 args = parser.parse_args()
 
